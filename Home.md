@@ -5,5 +5,5 @@
 
 ## Table of contents
 
-[Demos](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Demos)
-[HOWTO / Anleitungen](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Howto)
+1. [Demos](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Demos)
+2. [HOWTO / Anleitungen](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Howto)
