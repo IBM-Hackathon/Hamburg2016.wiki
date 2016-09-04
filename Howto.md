@@ -1,4 +1,4 @@
-# A hand-picked collection of HOWTO style articles
+# A hand-picked collection of HOWTO style articles and overviews
 
 ## Bluemix
 
