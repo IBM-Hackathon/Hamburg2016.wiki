@@ -8,3 +8,4 @@
 ## Watson
 
 * [Watson Developer Cloud Starter Kits](https://www.ibm.com/watson/developercloud/starter-kits.html)
+* [Watson API Explorer](https://watson-api-explorer.mybluemix.net/)
