@@ -5,4 +5,4 @@
 
 ## Table of contents
 
-
+[HOWTO](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Howto)
