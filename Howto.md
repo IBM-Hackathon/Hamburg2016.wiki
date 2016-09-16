@@ -10,3 +10,4 @@
 * [Watson Developer Cloud Starter Kits](https://www.ibm.com/watson/developercloud/starter-kits.html)
 * [Watson Developer Cloud on GitHub](https://github.com/watson-developer-cloud)
 * [Watson API Explorer](https://watson-api-explorer.mybluemix.net/)
+* [Watson and NodeRED](https://github.com/watson-developer-cloud/node-red-labs)
