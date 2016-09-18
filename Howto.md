@@ -11,7 +11,12 @@
 * [Watson Developer Cloud on GitHub](https://github.com/watson-developer-cloud)
 * [Watson API Explorer](https://watson-api-explorer.mybluemix.net/)
 * [Watson and NodeRED](https://github.com/watson-developer-cloud/node-red-labs)
-* [Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis)
+
+## Cognitive APIs
+
+* [Getting started with Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/docs/getting-started.md)
+* [How to use Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/docs/howto.md)
+* [Sample Application](https://github.com/IBM-Hackathon/cognitive-apis)
 
 ## Watson Recipes
 
