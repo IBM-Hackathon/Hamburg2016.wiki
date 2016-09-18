@@ -14,8 +14,8 @@
 
 ## Cognitive APIs
 
-* [Getting started with Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/docs/getting-started.md)
-* [How to use Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/docs/howto.md)
+* [Getting started with Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/blob/master/docs/getting-started.md)
+* [How to use Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/blob/master/docs/howto.md)
 * [Sample Application](https://github.com/IBM-Hackathon/cognitive-apis)
 
 ## Watson Recipes
