@@ -25,3 +25,7 @@ Zu den Demos gibt es jeweils Quellcode auf GitHub
     * Taxonomy Classification (English)
     * Webpage extraction: Author, Text, Microformats, Feeds
 
+## Combined Demos
+
+* Die [Audio Analysis](https://audio-analysis-application-starter-kit.mybluemix.net/) Demo extrahiert die Tonspur aus einem YouTube Video, transkribiert den Text und extrahiert Konzepte
+
