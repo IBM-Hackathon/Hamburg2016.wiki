@@ -12,6 +12,8 @@
 * [Watson API Explorer](https://watson-api-explorer.mybluemix.net/)
 * [Watson and NodeRED](https://github.com/watson-developer-cloud/node-red-labs)
 
+* [Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis)
+
 ## Watson Recipes
 
 Found here: [Recipes: Cognitive computing](https://developer.ibm.com/recipes/tutorials/category/cognitive-computing/)
