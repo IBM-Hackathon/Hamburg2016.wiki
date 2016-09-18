@@ -22,6 +22,12 @@ Found here: [Recipes: Cognitive computing](https://developer.ibm.com/recipes/tut
 * Dialoge zwischen Mensch und Maschine: [Watson Conversation over SMS](https://developer.ibm.com/recipes/tutorials/watson-conversation-over-sms/). Sowas ginge sicherlich auch mit [Slack](https://api.slack.com/).
 * Live Übersetzen: [Translated Echo](https://developer.ibm.com/recipes/tutorials/translated-echo-leverage-watson-iot-platform-to-translate-voice/)
 
+## Weather Recipes
+
+* Build a weather-tracking application in the cloud: [Part 1](https://www.ibm.com/developerworks/cloud/library/cl-bluemix-weather-php-app/index.html) + [Part 2](https://www.ibm.com/developerworks/cloud/library/cl-bluemix-weather-php-app-2/)
+* [Send Real Time Weather alerts, directly to your Phone](https://developer.ibm.com/recipes/tutorials/send-real-time-weather-alerts-directly-to-your-phone/)
+* [Analyze weather data within your browser using Spark on Bluemix](https://www.ibm.com/developerworks/library/ba-analyze-weather-data-spark-bluemix-trs/index.html)
+
 ## Data Science Recipes
 
 * Solving data-science problems with Python, Spark, Cloudant and Bluemix Part 1: [Creating a Cloudant database and loading data with Python](https://developer.ibm.com/recipes/tutorials/introduction-to-data-science-tools-in-bluemix/)
