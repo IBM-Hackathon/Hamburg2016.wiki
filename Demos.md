@@ -11,5 +11,17 @@ Zu den Demos gibt es jeweils Quellcode auf GitHub
 ## Text and Language
 
 * Der [Natural Language Classifier](http://natural-language-classifier-demo.mybluemix.net/) erkennt das Hauptthema in kurzen Texten, z.B. worum es in einer Frage geht.
-* Mithilfe von [Conversation](https://conversation-demo.mybluemix.net/) ermöglicht Dialoge zwischen Mensch und Maschine. Ein aktuelles Beispiel ist [Olli](https://www.youtube.com/watch?v=K564rXrlZbc), ein selbstfahrender Minibus.
+* [Conversation](https://conversation-demo.mybluemix.net/) ermöglicht Dialoge zwischen Mensch und Maschine. Ein aktuelles Beispiel ist [Olli](https://www.youtube.com/watch?v=K564rXrlZbc), ein selbstfahrender Minibus.
+* Mit [Retrieve and Rank](http://retrieve-and-rank-demo.mybluemix.net/rnr-demo/dist/#/) können intelligente Antworten aus einer Datenbasis gesucht werden. Maschine Learning verbessert die Relevanz der mit "Search" gefundenen Ergebnisse.
 * [Personality Insights](https://personality-insights-livedemo.mybluemix.net/) erkennt Persönlichkeitszüge einer Person anhand der Wortwohl in deren Texten (z.B. aus Twitter).
+* [Alchemy Language](https://alchemy-language-demo.mybluemix.net/) ist das "Schweizer Taschenmesser" unter den kognitiven Services. Dieser Watson Service bietet:
+** Language Detection (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
+** Entity Extraction (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
+** Keyword Extraction (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
+** Sentiment Analysis (English, German, French, Italian, Portuguese, Russian, Spanish, Arabic)
+** Concept Tagging (English, Spanish)
+** Relation Extraction (English, Spanish)
+** Emotion Analysis (English)
+** Taxonomy Classification (English)
+** Webpage extraction: Author, Text, Microformats, Feeds
+
