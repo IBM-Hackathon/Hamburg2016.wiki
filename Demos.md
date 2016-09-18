@@ -13,6 +13,7 @@ Zu den Demos gibt es jeweils Quellcode auf GitHub
 * Der [Natural Language Classifier](http://natural-language-classifier-demo.mybluemix.net/) erkennt das Hauptthema in kurzen Texten, z.B. worum es in einer Frage geht.
 * [Conversation](https://conversation-demo.mybluemix.net/) ermöglicht Dialoge zwischen Mensch und Maschine. Ein aktuelles Beispiel ist [Olli](https://www.youtube.com/watch?v=K564rXrlZbc), ein selbstfahrender Minibus.
 * Mit [Retrieve and Rank](http://retrieve-and-rank-demo.mybluemix.net/rnr-demo/dist/#/) können intelligente Antworten aus einer Datenbasis gesucht werden. Maschine Learning verbessert die Relevanz der mit "Search" gefundenen Ergebnisse.
+* Mit Hilfe von [Document Conversion](https://document-conversion-demo.mybluemix.net/) können HTML, PDF und Microsoft™ Word Dokumente in einfaches HTML, Text oder Antwort-Einheiten konvertiert werden. Letztere werden benutzt um den "Retrieve and Rank" service zu trainieren.
 * [Personality Insights](https://personality-insights-livedemo.mybluemix.net/) erkennt Persönlichkeitszüge einer Person anhand der Wortwohl in deren Texten (z.B. aus Twitter).
 * [Alchemy Language](https://alchemy-language-demo.mybluemix.net/) ist das "Schweizer Taschenmesser" unter den kognitiven Services. Dieser Watson Service bietet:
     * Language Detection (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
