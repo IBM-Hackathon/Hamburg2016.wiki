@@ -15,13 +15,13 @@ Zu den Demos gibt es jeweils Quellcode auf GitHub
 * Mit [Retrieve and Rank](http://retrieve-and-rank-demo.mybluemix.net/rnr-demo/dist/#/) können intelligente Antworten aus einer Datenbasis gesucht werden. Maschine Learning verbessert die Relevanz der mit "Search" gefundenen Ergebnisse.
 * [Personality Insights](https://personality-insights-livedemo.mybluemix.net/) erkennt Persönlichkeitszüge einer Person anhand der Wortwohl in deren Texten (z.B. aus Twitter).
 * [Alchemy Language](https://alchemy-language-demo.mybluemix.net/) ist das "Schweizer Taschenmesser" unter den kognitiven Services. Dieser Watson Service bietet:
-** Language Detection (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
-** Entity Extraction (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
-** Keyword Extraction (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
-** Sentiment Analysis (English, German, French, Italian, Portuguese, Russian, Spanish, Arabic)
-** Concept Tagging (English, Spanish)
-** Relation Extraction (English, Spanish)
-** Emotion Analysis (English)
-** Taxonomy Classification (English)
-** Webpage extraction: Author, Text, Microformats, Feeds
+    * Language Detection (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
+    * Entity Extraction (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
+    * Keyword Extraction (English, German, French, Italian, Portuguese, Russian, Spanish, Swedish)
+    * Sentiment Analysis (English, German, French, Italian, Portuguese, Russian, Spanish, Arabic)
+    * Concept Tagging (English, Spanish)
+    * Relation Extraction (English, Spanish)
+    * Emotion Analysis (English)
+    * Taxonomy Classification (English)
+    * Webpage extraction: Author, Text, Microformats, Feeds
 
