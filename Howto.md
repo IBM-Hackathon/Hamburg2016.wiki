@@ -14,10 +14,10 @@
 * [Watson API Explorer](https://watson-api-explorer.mybluemix.net/)
 * [Watson and NodeRED](https://github.com/watson-developer-cloud/node-red-labs)
 
-## Cognitive APIs
+## G-Cloud Cognitive APIs
 
-* [Getting started with Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/blob/master/docs/getting-started.md)
-* [How to use Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/blob/master/docs/howto.md)
+* [Getting started with G-Cloud Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/blob/master/docs/getting-started.md)
+* [How to use G-Cloud Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/blob/master/docs/howto.md)
 * [Sample Application](https://github.com/IBM-Hackathon/cognitive-apis)
 
 ## Watson Recipes
@@ -44,3 +44,13 @@ Found here: [Recipes: Cognitive computing](https://developer.ibm.com/recipes/tut
 * Part 4: [Graphical Visualization of your data with Cloudant, Spark, Python and Matplotlib](https://developer.ibm.com/recipes/tutorials/introduction-to-data-science-tools-in-bluemix-part-4/)
 * Part 5: [Calculating and Plotting Confidence levels in Spark, Bluemix, Python](https://developer.ibm.com/recipes/tutorials/introduction-to-data-science-tools-in-bluemix-part-5/)
 * Part 6: [Coding a plotting a regression analysis to predict values](https://developer.ibm.com/recipes/tutorials/introduction-to-datascience-tools-in-bluemix-part-6/)
+
+## NodeRED
+
+...
+
+## Nao
+
+* [1st steps](https://community.ald.softbankrobotics.com/en/resources/tutorials/first-steps-nao-0)
+* [Developer Guide](http://doc.aldebaran.com/2-4/index_dev_guide.html)
+* [APIs](http://doc.aldebaran.com/2-4/naoqi/index.html)
