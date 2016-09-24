@@ -2,7 +2,7 @@
 
 [general](https://github.com/IBM-Hackathon/Germany2016/wiki) / Hamburg / [Berlin](https://github.com/IBM-Hackathon/Berlin2016/wiki) / [Frankfurt](https://github.com/IBM-Hackathon/Frankfurt2016/wiki)
 
-[[images/HackathonHamburg_440x220.jpg]]
+[[images/HackathonHamburg_810x321.jpg]]
 
 [Anmeldung über Eventbrite](https://www.eventbrite.de/e/meet-watson-the-platform-for-cognitive-business-ibm-hackathon-hamburg-tickets-27298770357?cm_mc_uid=95002214683014677156645&cm_mc_sid_50200000=1472985564)
 
