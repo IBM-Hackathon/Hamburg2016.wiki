@@ -47,7 +47,9 @@ Found here: [Recipes: Cognitive computing](https://developer.ibm.com/recipes/tut
 
 ## NodeRED
 
-...
+* [Get started with Node-RED](https://medium.com/ibm-watson-developer-cloud/get-started-with-node-red-77b304558b75)
+* [Create a flow in Node-RED using Watson APIs](https://medium.com/ibm-watson-developer-cloud/create-a-flow-in-node-red-using-watson-apis-7f436f567cc7)
+* [Create your Slack bot with Conversation API & Node-RED](https://medium.com/ibm-watson-developer-cloud/create-your-slack-bot-with-conversation-api-node-red-a5bf82aad24d)
 
 ## Nao
 
