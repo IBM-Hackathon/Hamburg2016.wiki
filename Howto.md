@@ -14,7 +14,7 @@
 * [Watson API Explorer](https://watson-api-explorer.mybluemix.net/)
 * [Watson and NodeRED](https://github.com/watson-developer-cloud/node-red-labs)
 
-## G-Cloud Cognitive APIs
+## Cognitive APIs on the IBM German Cognitive Industry Cloud (G-Cloud)
 
 * [Getting started with G-Cloud Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/blob/master/docs/getting-started.md)
 * [How to use G-Cloud Cognitive APIs](https://github.com/IBM-Hackathon/cognitive-apis/blob/master/docs/howto.md)
