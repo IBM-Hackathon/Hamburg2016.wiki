@@ -35,3 +35,7 @@
   * [Technical Guide](http://doc.aldebaran.com/2-1/family/index.html)
   * [Programming Guide](http://doc.aldebaran.com/2-1/dev/programming_index.html#dev-index)
   * [Choregraphe Suite](http://doc.aldebaran.com/2-4/software/choregraphe/index.html)
+
+## Collaborate with other Hackers
+
+* [#nao channel](https://ibm-hackathon.slack.com/messages/nao/) in our IBM-Hackthon Slack team
