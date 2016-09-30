@@ -5,6 +5,10 @@
 ## Software you need
 
 * Get and install [Python 2.7.12](https://www.python.org/downloads/) (not 3.x !) for a fast an easy start. C++ and Java are supported too, but we haven't tried them yet. Up to you.
+* Register as a Nao developer:
+  * Go [Softbank Robotics](https://community.ald.softbankrobotics.com/en/developerprogram#section3)
+  * Click "Sign in"
+  * Receive code (you need to install Choregraphe)
 * From [Downloads](https://community.ald.softbankrobotics.com/en/resources/software/language/en-gb/robot/nao-2) you want:
   * Choregraphe suite
   * Python NAOqi SDK
@@ -30,3 +34,4 @@
   * [User Guide](http://doc.aldebaran.com/2-1/nao/index.html)
   * [Technical Guide](http://doc.aldebaran.com/2-1/family/index.html)
   * [Programming Guide](http://doc.aldebaran.com/2-1/dev/programming_index.html#dev-index)
+  * [Choregraphe Suite](http://doc.aldebaran.com/2-4/software/choregraphe/index.html)
