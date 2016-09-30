@@ -1,1 +1,33 @@
+[Hamburg](https://github.com/IBM-Hackathon/Hamburg2016/wiki) > [Howto](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Howto) > Nao
+
 = Nao
+
+== Software you need
+
+* Get and install [Python 2.7.12](https://www.python.org/downloads/) (not 3.x !) for a fast an easy start. C++ and Java are supported too, but we haven't tried them yet. Up to you.
+* From [Downloads](https://community.ald.softbankrobotics.com/en/resources/software/language/en-gb/robot/nao-2) you want:
+** Choregraphe suite
+** Python NAOqi SDK
+
+== Connect Nao to your computer
+
+...
+
+== Hello World
+
+* [Hello World using Choregraphe](http://doc.aldebaran.com/2-1/getting_started/helloworld_choregraphe.html)
+* [Hello World in Python](http://doc.aldebaran.com/2-1/getting_started/helloworld_python.html)
+* [Python in Choregraphe](http://doc.aldebaran.com/2-1/getting_started/helloworld_choregraphe_script.html)
+
+== Connecting Nao to Watson
+
+...
+
+== More information
+
+* [Nao Code Samples](https://community.ald.softbankrobotics.com/en/resources/tutorials/language/en-gb)
+* [Further Documentation](https://community.ald.softbankrobotics.com/en/resources/documents/language/en-gb/robot/nao-2)
+** [User Guide](http://doc.aldebaran.com/2-1/nao/index.html)
+** [Technical Guide](http://doc.aldebaran.com/2-1/family/index.html)
+** [Programming Guide](http://doc.aldebaran.com/2-1/dev/programming_index.html#dev-index)
+
