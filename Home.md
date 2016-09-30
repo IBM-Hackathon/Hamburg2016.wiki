@@ -1,6 +1,6 @@
-# IBM Hackathon 2016 Hamburg (07.-09.10.2016)
-
 [general](https://github.com/IBM-Hackathon/Germany2016/wiki) / Hamburg / [Berlin](https://github.com/IBM-Hackathon/Berlin2016/wiki) / [Frankfurt](https://github.com/IBM-Hackathon/Frankfurt2016/wiki)
+
+# IBM Hackathon 2016 Hamburg (07.-09.10.2016)
 
 [[images/HackathonHamburg_810x321.jpg]]
 
