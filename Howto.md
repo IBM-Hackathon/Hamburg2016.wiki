@@ -27,9 +27,10 @@ Found here: [Recipes: Cognitive computing](https://developer.ibm.com/recipes/tut
 * Sprechen: [Text to speech (Deutsch, Englisch, Französisch, ...)](https://developer.ibm.com/recipes/tutorials/cognitive-application-using-watson-text-to-speech-that-enables-voice-interaction-between-device-d/)
 * Hören: [Speech to text (Englisch, Spanisch, Französisch, ...)](https://developer.ibm.com/recipes/tutorials/create-an-ai-bot-to-transcribe-audio-with-watson/)
 * Hören, Sprechen, Klassifizieren: [General Architecture for Voice Interaction Quickstart guide](https://developer.ibm.com/recipes/tutorials/general-architecture-for-voice-interaction-quickstart-guide/)
-* Dialoge zwischen Mensch und Maschine: [Watson Conversation over SMS](https://developer.ibm.com/recipes/tutorials/watson-conversation-over-sms/). Sowas ginge sicherlich auch mit [Slack](https://api.slack.com/).
+* Dialoge zwischen Mensch und Maschine:  
+  [Watson Conversation over SMS](https://developer.ibm.com/recipes/tutorials/watson-conversation-over-sms/)  
+  [How To Build a Slack Bot Using Watson Conversation and Spoonacular API](https://medium.com/ibm-watson-developer-cloud/how-to-build-a-recipe-slack-bot-using-watson-conversation-and-spoonacular-api-487eacaf01d4)
 * Live Übersetzen: [Translated Echo](https://developer.ibm.com/recipes/tutorials/translated-echo-leverage-watson-iot-platform-to-translate-voice/)
-* [How To Build a Recipe Slack Bot Using Watson Conversation and Spoonacular API](https://medium.com/ibm-watson-developer-cloud/how-to-build-a-recipe-slack-bot-using-watson-conversation-and-spoonacular-api-487eacaf01d4)
 
 ## Weather Recipes
 
