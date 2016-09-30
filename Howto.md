@@ -58,3 +58,4 @@ Found here: [Recipes: Cognitive computing](https://developer.ibm.com/recipes/tut
 * [1st steps](https://community.ald.softbankrobotics.com/en/resources/tutorials/first-steps-nao-0)
 * [Developer Guide](http://doc.aldebaran.com/2-4/index_dev_guide.html)
 * [APIs](http://doc.aldebaran.com/2-4/naoqi/index.html)
+* [Nao at the #HackathonHamburg](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Nao)
