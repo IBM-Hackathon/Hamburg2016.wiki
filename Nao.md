@@ -27,6 +27,6 @@
 
 * [Nao Code Samples](https://community.ald.softbankrobotics.com/en/resources/tutorials/language/en-gb)
 * [Further Documentation](https://community.ald.softbankrobotics.com/en/resources/documents/language/en-gb/robot/nao-2)
-** [User Guide](http://doc.aldebaran.com/2-1/nao/index.html)
-** [Technical Guide](http://doc.aldebaran.com/2-1/family/index.html)
-** [Programming Guide](http://doc.aldebaran.com/2-1/dev/programming_index.html#dev-index)
+  * [User Guide](http://doc.aldebaran.com/2-1/nao/index.html)
+  * [Technical Guide](http://doc.aldebaran.com/2-1/family/index.html)
+  * [Programming Guide](http://doc.aldebaran.com/2-1/dev/programming_index.html#dev-index)
