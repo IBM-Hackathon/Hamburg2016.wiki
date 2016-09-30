@@ -6,8 +6,8 @@
 
 * Get and install [Python 2.7.12](https://www.python.org/downloads/) (not 3.x !) for a fast an easy start. C++ and Java are supported too, but we haven't tried them yet. Up to you.
 * From [Downloads](https://community.ald.softbankrobotics.com/en/resources/software/language/en-gb/robot/nao-2) you want:
-** Choregraphe suite
-** Python NAOqi SDK
+  * Choregraphe suite
+  * Python NAOqi SDK
 
 ## Connect Nao to your computer
 
