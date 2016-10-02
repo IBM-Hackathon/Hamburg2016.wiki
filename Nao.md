@@ -15,7 +15,8 @@
 
 ## Connect Nao to your computer
 
-...
+* Press the button on Nao's breast and he will tell you his IP address. Take a note of it.
+* Start Choregraphe
 
 ## Hello World
 
