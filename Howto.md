@@ -4,6 +4,7 @@
 
 ## Bluemix
 
+* [Erste Schritte in Bluemix](https://github.com/IBM-Hackathon/Germany2016/wiki/Bluemix)
 * [developerWorks Technical Library](https://www.ibm.com/developerworks/views/global/libraryview.jsp?site_id=1&contentarea_by=All%20Zones&sort_by=Date&sort_order=2&start=1&end=100&topic_by=-1&product_by=-1&type_by=All%20Types&show_abstract=false&search_by=bluemix&industry_by=-1&series_title_by=)
 * [Software built with Bluemix](http://devpost.com/software/built-with/bluemix)
 
@@ -34,6 +35,7 @@ Found here: [Recipes: Cognitive computing](https://developer.ibm.com/recipes/tut
 
 ## Weather Recipes
 
+* [Weather API Beispiele](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Weather)
 * Build a weather-tracking application in the cloud: [Part 1](https://www.ibm.com/developerworks/cloud/library/cl-bluemix-weather-php-app/index.html) + [Part 2](https://www.ibm.com/developerworks/cloud/library/cl-bluemix-weather-php-app-2/)
 * [Send Real Time Weather alerts, directly to your Phone](https://developer.ibm.com/recipes/tutorials/send-real-time-weather-alerts-directly-to-your-phone/)
 * [Analyze weather data within your browser using Spark on Bluemix](https://www.ibm.com/developerworks/library/ba-analyze-weather-data-spark-bluemix-trs/index.html)
