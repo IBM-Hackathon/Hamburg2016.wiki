@@ -4,7 +4,7 @@
 
 ## Software you need
 
-* Get and install [Python 2.7.12](https://www.python.org/downloads/) (not 3.x !) for a fast an easy start. C++ and Java are supported too, but we haven't tried them yet. Up to you.
+* Get and install [Python 2.7.12](https://www.python.org/downloads/) (not 3.x !) for a fast and easy start. C++ and Java are supported too, but we haven't tried them yet. Up to you.
 * Register as a Nao developer:
   * Go [Softbank Robotics](https://community.ald.softbankrobotics.com/en/developerprogram#section3)
   * Click "Sign in"
