@@ -4,7 +4,7 @@
 
 [[images/HackathonHamburg_810x321.jpg]]
 
-[Lagaplan MLOVE Campus](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Lageplan)
+[Lageplan MLOVE Campus](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Lageplan)
 
 ## Table of contents
 
