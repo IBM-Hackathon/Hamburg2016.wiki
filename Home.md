@@ -10,6 +10,6 @@
 
 1. [Demos](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Demos)
 2. [HOWTO / Anleitungen](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Howto)
-3. [Slack Team](http://ibm-hackathon.slack.com/) ([add yourself](http://ibm.23-5.eu:3023/)
+3. [Slack Team](http://ibm-hackathon.slack.com/) ([add yourself](http://ibm.23-5.eu:3023/))
 4. [IBM Bluemix DevOps Services](https://hub.jazz.net/project/tgau/IBM-Hackathon/overview) /
 [JazzHub Dashboard](https://hub.jazz.net/ccm40/web/projects/tgau%20|%20IBM-Hackathon#action=com.ibm.team.dashboard.viewDashboard)
