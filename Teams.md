@@ -1,5 +1,11 @@
 # Übersicht der Teams 
 
+Bitte Schablone von unten hier hoch kopieren und ausfüllen.  
+Alternativ: seaparate Page "Team-NN" anlegen und von hier verlinken.
+
+***
+
+HIER BITTE
 
 ***
 
