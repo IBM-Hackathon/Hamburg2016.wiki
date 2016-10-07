@@ -17,3 +17,4 @@
 6. Logistik
   * [Lageplan MLOVE Campus](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Lageplan)
   * [Agenda](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Agenda)
+7. [Challenges](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Challenges)
