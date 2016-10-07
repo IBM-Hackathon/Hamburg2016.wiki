@@ -13,8 +13,8 @@
 
 ### Challenge: "Name der Lösung"
 
-* [Demo-Link](http://XXX.eu-gb.mybluemix.net/)
-* Code-Link: Entweder auf [Bluemix DevOps Services Track&Plan Projekt](https://hub.jazz.net/) oder [GitHub.com Repository](https://github.com/IBM-Hackathon)
+* Live [Demo-Link](http://XXX.eu-gb.mybluemix.net/)
+* Code-Link: Entweder auf [Bluemix DevOps Services Track&Plan Projekt](https://hub.jazz.net/) (dort gibt es auch Git) oder [GitHub.com Repository](https://github.com/IBM-Hackathon) innerhalb der IBM-Hackathon org.
 * Link auf Präsentation (optional)
 
 ### Architektur
