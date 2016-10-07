@@ -9,7 +9,7 @@
 ## Table of contents
 
 1. [Demos](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Demos)
-2. [HOWTO / Anleitungen](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Howto)
+2. [HOWTO / Anleitungen](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Howto) zu Watson und mehr
 3. [Slack Team, #hamburg channel](https://ibm-hackathon.slack.com/messages/hamburg/) (**[add yourself](http://ibm.23-5.eu:3023/)**)
 4. Box Folders: [Hamburg2016](https://ibm.box.com/s/d7q1pbpvbp75kqgm8aqvo27sforgma1q) + [Software](https://ibm.box.com/s/v78ueu6xss79ejsryu7xglbtxmil5td6)
 5. [IBM Bluemix DevOps Services](https://hub.jazz.net/project/tgau/IBM-Hackathon/overview) /
