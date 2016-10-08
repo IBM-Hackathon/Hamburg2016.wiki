@@ -6,6 +6,7 @@ Alternativ: seaparate Page "Team-NN" anlegen und von hier verlinken.
 ***
 
 * [Team walis](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Team-walis)
+* [Team Naomi](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Team-naomi)
 * HIER BITTE
 
 ***
