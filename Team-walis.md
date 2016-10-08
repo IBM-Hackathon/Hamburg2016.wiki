@@ -3,7 +3,7 @@
 
 ### Team Members
 
-* marc
+* [marc](https://github.com/marc-fiedler)
 * jan 
 * dominik
 * george
