@@ -1,0 +1,27 @@
+
+# Team Walis
+
+### Team Members
+
+* marc
+* jan 
+* dominik
+* george
+* [tjado](https://github.com/tejado)
+
+### Challenge: Alzheimer / Pill Medication
+
+* Video demo coming soon 
+* Code-Link coming soon
+* Presentation coming soon
+
+### Architecture
+
+* Cool stuff
+* NAO
+* Watson
+* Some cloudy webservices
+* iOS (Objective-C)
+* Python
+
+Architecture pic coming soon!
