@@ -14,6 +14,7 @@
 * Video demo coming soon 
 * Code-Link coming soon
 * Presentation coming soon
+* [Twitter Impressios](https://twitter.com/hashtag/walis)
 
 ### Architecture
 
