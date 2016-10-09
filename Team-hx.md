@@ -16,4 +16,4 @@
 
 * Watson ist nicht genutzt, verschiedene Möglichkeiten wurden erarbeitet
 * Bluemix: Nope, not going to happen
-* Python 3.5 + Django 1.10. + angularjs
+* Python 3.5 + Django 1.10. + ExpressJS
