@@ -12,9 +12,9 @@
 ### Challenge: Alzheimer / Pill Medication
 
 * Video demo coming soon 
-* Code-Link coming soon
+* Code: [github](https://github.com/IBM-Hackathon/walis)
 * Presentation coming soon
-* [Twitter Impressios](https://twitter.com/hashtag/walis)
+* Twitter [team page](https://twitter.com/Walis2016) and [hashtag](https://twitter.com/search?q=%23walis%20since%3A2016-10-07&src=typd)
 
 ### Architecture
 
